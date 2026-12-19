@@ -1,6 +1,6 @@
 'use strict';
-const CACHE='hos-shell-v1.1.0';
-const SHELL=['./','./index.html','./style-v1.1.css','./data-v1.1.js','./app-v1.1.js','./manifest.webmanifest','./icon-192.png','./icon-512.png'];
+const CACHE='hos-shell-v1.2.0';
+const SHELL=['./','./index.html','./style-v1.2.css','./data-v1.2.js','./app-v1.2.js','./manifest.webmanifest','./icon-192.png','./icon-512.png'];
 self.addEventListener('install',event=>event.waitUntil(caches.open(CACHE).then(c=>c.addAll(SHELL.map(s=>new Request(new URL(s,self.registration.scope),{cache:'reload'}))))));
 self.addEventListener('message',event=>{if(event.data?.type==='SKIP_WAITING')event.waitUntil(self.skipWaiting())});
 self.addEventListener('activate',event=>event.waitUntil((async()=>{await self.clients.claim();const keys=await caches.keys();await Promise.all(keys.filter(k=>k.startsWith('hos-shell-')&&k!==CACHE).map(k=>caches.delete(k)));})()));

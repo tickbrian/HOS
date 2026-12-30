@@ -1,6 +1,6 @@
 # HOS — Health Operating System
 
-Release: 1.0
+Release: 1.3.0
 
 Local-first, mobile-first progressive web app. No framework, build step, external API, analytics, account, or subscription. Default program: Strength V3. This folder contains **only app code and generic program defaults**; your private history is supplied separately.
 
@@ -33,3 +33,12 @@ Storage is local to the browser origin and device, not cloud-synchronized or enc
 ## Validation status
 
 JavaScript syntax checks and a Node VM test harness passed for all six screens (five tabs plus Settings), all Trends views, set logging/finish and rest timestamp, persistence writes, import validation and sample analytics, program/library rendering, report generation and backup validation. Full browser navigation was blocked by environment policy, so actual browser interaction, service worker offline behavior, iPhone safe areas, clipboard/share, wake lock and sound still require device testing. First launch is a beta-quality build; keep your existing records until you confirm reliable logging and backup restoration on your iPhone.
+
+## Release 1.3.0
+
+- Weekly training totals and muscle overview appear above daily training/cardio.
+- Strength V4.0 is available as an optional program, with 33 exercise slots and 66 working sets; schedule it in My programs. January 4, 2027 is the suggested effective date. Existing programs, history and per-date overrides remain intact.
+- Completed workouts can carry exercise selection, order, set count and rep/rest targets forward to the matching weekday in the same activation period. Mark atypical sessions temporary. Historical sessions are not rewritten or automatically inferred as templates. Incomplete or skipped sessions do not become templates.
+- Independent left/right rep entry for unilateral exercises and hammer curls. Previous logs keep their original conventions; the weaker side governs progression while both sides contribute to volume. Smith plate-per-side variants store the optional starting resistance on each set. Unknown bar resistance means plate-only volume, explicitly labeled. Legacy Smith entries are retained.
+- Rest intervals in current plans clamp to 120–180 seconds. Two-tone completion signal retries when foreground audio resumes; iOS background audio depends on the operating system. Explicit edits to future sets are not overwritten by earlier set logging.
+- Failed workout completion and program activation writes do not show a success or discard the active data. Retry or export a full backup if storage is unavailable. Before updating on a device, finish the current workout and export a private backup; do not upload backups to the public repository.

@@ -1,12 +1,18 @@
-# HOS 1.4.0
+# HOS 1.4.1
 
 HOS is an offline-capable training journal. It keeps your data in the current browser or installed web app. It does not sync your history between devices.
 
 ## Update an existing installation
 
-Before updating, finish any active session. Use **Settings → Export full backup** and keep that file private. Keep the same GitHub Pages address and app icon. Open the installed HOS while online, choose **Settings → Check for updates → Update Now**, and check for version 1.4.0.
+Before updating, finish any active session. Use **Settings → Export full backup** and keep that file private. Keep the same GitHub Pages address and app icon. Open the installed HOS while online, choose **Settings → Check for updates → Update Now**, and check for version 1.4.1.
 
 Your active plan stays selected. To switch, choose **Train → My programs → Strength V4.0 → Activate / schedule**. Choose an effective date. Existing workouts and overrides stay in place. Strength V4.0 has five lifting days and 66 working sets. Its two barbell bench sessions fall on Monday and Thursday. Machine abs are on Wednesday and Friday.
+
+## Appearance
+
+Choose **Settings → Appearance → Stealth → Apply theme** to use the new gunmetal finish. Weekly gains are mint green, and completion checks stay silver. Tap **All themes** to preview any of the 19 presets. Your existing colors stay active until you choose a theme. **Customize colors** lets you set weekly gains and completion checks separately. Enter a name to keep a copy under **Saved themes**.
+
+**Light** and **Dark** recall your latest choices. **Auto** switches between them with your device. **Restore default** returns to Glacier Pro. Theme changes stay on this device and full backups include your preferences.
 
 ## Start on another phone
 
